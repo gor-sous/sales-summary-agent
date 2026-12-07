@@ -1,0 +1,7 @@
+# FAKE DEMO DATA — not from a real warehouse. Invented stock levels and costs.
+sku,product_name,starting_on_hand,ending_on_hand,unit_cost,lead_time_days,target_cover_days
+SKU-NOTE-A4,Demo Notebook A4,80,12,1.40,14,30
+SKU-PEN-BLK,Demo Ballpoint Pen Black,200,20,0.25,10,21
+SKU-TAPE-CLR,Demo Packing Tape,150,40,0.90,21,30
+SKU-BOX-S,Demo Shipping Box S,300,85,0.40,14,21
+SKU-BAG-M,Demo Mailer Bag M,400,30,0.15,7,21

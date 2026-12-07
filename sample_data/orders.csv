@@ -1,0 +1,24 @@
+# FAKE DEMO DATA — not from a real store. Invented customers, SKUs, and amounts.
+order_id,order_date,customer_id,customer_name,sku,product_name,qty,unit_price,currency
+ORD-10001,2026-07-03,CUST-1001,Cedar Demo Shop,SKU-NOTE-A4,Demo Notebook A4,40,3.50,USD
+ORD-10001,2026-07-03,CUST-1001,Cedar Demo Shop,SKU-PEN-BLK,Demo Ballpoint Pen Black,120,0.80,USD
+ORD-10002,2026-07-11,CUST-1002,Northpoint Sample Co.,SKU-TAPE-CLR,Demo Packing Tape,24,2.25,USD
+ORD-10002,2026-07-11,CUST-1002,Northpoint Sample Co.,SKU-BOX-S,Demo Shipping Box S,60,1.10,USD
+ORD-10003,2026-07-18,CUST-1003,Maple Harbor Outlet,SKU-NOTE-A4,Demo Notebook A4,15,3.50,USD
+ORD-10004,2026-07-25,CUST-1004,Blue Mesa Wholesale,SKU-BAG-M,Demo Mailer Bag M,200,0.45,USD
+ORD-10004,2026-07-25,CUST-1004,Blue Mesa Wholesale,SKU-TAPE-CLR,Demo Packing Tape,48,2.25,USD
+ORD-10005,2026-08-02,CUST-1001,Cedar Demo Shop,SKU-BOX-S,Demo Shipping Box S,80,1.10,USD
+ORD-10005,2026-08-02,CUST-1001,Cedar Demo Shop,SKU-BAG-M,Demo Mailer Bag M,150,0.45,USD
+ORD-10006,2026-08-09,CUST-1005,Fathom Test Buyer,SKU-PEN-BLK,Demo Ballpoint Pen Black,40,0.80,USD
+ORD-10007,2026-08-16,CUST-1002,Northpoint Sample Co.,SKU-NOTE-A4,Demo Notebook A4,25,3.50,USD
+ORD-10007,2026-08-16,CUST-1002,Northpoint Sample Co.,SKU-PEN-BLK,Demo Ballpoint Pen Black,80,0.80,USD
+ORD-10008,2026-08-23,CUST-1003,Maple Harbor Outlet,SKU-BOX-S,Demo Shipping Box S,30,1.10,USD
+ORD-10009,2026-08-30,CUST-1004,Blue Mesa Wholesale,SKU-BAG-M,Demo Mailer Bag M,180,0.45,USD
+ORD-10010,2026-09-06,CUST-1001,Cedar Demo Shop,SKU-NOTE-A4,Demo Notebook A4,35,3.50,USD
+ORD-10010,2026-09-06,CUST-1001,Cedar Demo Shop,SKU-TAPE-CLR,Demo Packing Tape,18,2.25,USD
+ORD-10011,2026-09-13,CUST-1005,Fathom Test Buyer,SKU-NOTE-A4,Demo Notebook A4,8,3.50,USD
+ORD-10012,2026-09-20,CUST-1002,Northpoint Sample Co.,SKU-BOX-S,Demo Shipping Box S,45,1.10,USD
+ORD-10012,2026-09-20,CUST-1002,Northpoint Sample Co.,SKU-BAG-M,Demo Mailer Bag M,90,0.45,USD
+ORD-10013,2026-09-27,CUST-1004,Blue Mesa Wholesale,SKU-TAPE-CLR,Demo Packing Tape,36,2.25,USD
+ORD-10013,2026-09-27,CUST-1004,Blue Mesa Wholesale,SKU-BOX-S,Demo Shipping Box S,70,1.10,USD
+ORD-10014,2026-09-29,CUST-1001,Cedar Demo Shop,SKU-PEN-BLK,Demo Ballpoint Pen Black,60,0.80,USD
